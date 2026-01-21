@@ -1,0 +1,300 @@
+/* AuthForm.css - Modern Light Theme Login UI */
+
+/* Main Card Container */
+.auth-card {
+    max-width: 380px;
+    margin: 0 auto;
+    padding: 40px 35px;
+    background: linear-gradient(145deg, #e8f4fc 0%, #d4eaf7 100%);
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1),
+        0 8px 25px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Header Icon */
+.auth-header-icon {
+    width: 56px;
+    height: 56px;
+    background: white;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.auth-header-icon svg {
+    width: 28px;
+    height: 28px;
+    color: #1a1a2e;
+}
+
+/* Header Title */
+.auth-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+}
+
+/* Header Subtitle */
+.auth-subtitle {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+/* Input Group Styles */
+.input-group {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+/* Only style the first child SVG (email/lock icons on left) */
+.input-group>svg:first-child {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    width: 18px;
+    height: 18px;
+    pointer-events: none;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 14px 16px 14px 45px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.7);
+    color: #1a1a2e;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+/* Password input with toggle needs extra right padding */
+.input-group:has(.password-toggle) .auth-input {
+    padding-right: 42px;
+}
+
+.auth-input::placeholder {
+    color: #9ca3af;
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Password eye toggle button */
+.password-eye-toggle {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+    z-index: 10;
+    opacity: 1;
+}
+
+.password-eye-toggle.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.password-eye-toggle:hover {
+    opacity: 0.7;
+}
+
+.password-eye-toggle svg {
+    display: block;
+}
+
+/* Forgot Password Link */
+.forgot-password {
+    text-align: right;
+    margin-bottom: 20px;
+    margin-top: -8px;
+}
+
+.forgot-password a {
+    font-size: 13px;
+    color: #6b7280;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.forgot-password a:hover {
+    color: #3b82f6;
+}
+
+/* Main Submit Button */
+.auth-submit-btn {
+    width: 100%;
+    padding: 15px 24px;
+    background: #1a1a2e;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 24px;
+}
+
+.auth-submit-btn:hover {
+    background: #2d2d44;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(26, 26, 46, 0.25);
+}
+
+.auth-submit-btn:active {
+    transform: translateY(0);
+}
+
+/* Divider */
+.auth-divider {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #d1d5db, transparent);
+}
+
+.auth-divider span {
+    font-size: 13px;
+    color: #9ca3af;
+    white-space: nowrap;
+}
+
+/* Social Login Buttons */
+.social-login {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.social-btn {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    border-color: #d1d5db;
+}
+
+.social-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Google Colors */
+.social-btn.google svg {
+    color: #ea4335;
+}
+
+/* Facebook Colors */
+.social-btn.facebook svg {
+    color: #1877f2;
+}
+
+/* Apple Colors */
+.social-btn.apple svg {
+    color: #000000;
+}
+
+/* Switch Auth Mode */
+.auth-switch {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.auth-switch button {
+    background: none;
+    border: none;
+    color: #3b82f6;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 0;
+    margin-left: 4px;
+    transition: color 0.2s;
+}
+
+.auth-switch button:hover {
+    color: #2563eb;
+    text-decoration: underline;
+}
+
+/* Error Message */
+.auth-message {
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.auth-message.error {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+.auth-message.success {
+    background: #f0fdf4;
+    color: #16a34a;
+    border: 1px solid #bbf7d0;
+}
+
+/* Required asterisk - hidden, keeping for reference */
+.required-dot {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+    .auth-card {
+        margin: 0 16px;
+        padding: 30px 24px;
+    }
+
+    .social-btn {
+        width: 48px;
+        height: 48px;
+    }
+}
